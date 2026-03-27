@@ -1,0 +1,108 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: hsl(30, 38%, 92%);
+  line-height: 1.6;
+  font-family: "Montserrat";
+  color: hsl(228, 12%, 48%);
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: white;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 12px;
+  display: flex;
+}
+.left-section {
+  flex: 1;
+}
+picture img {
+  max-width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.right-section {
+  flex: 1;
+  padding: 30px;
+}
+.right-section p:nth-of-type(1) {
+  letter-spacing: 3.2px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+.right-section h1 {
+  color: hsl(212, 21%, 14%);
+  font-family: Fraunces;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.right-section p:nth-of-type(2) {
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 15px;
+}
+.price {
+  display: inline-flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.price span:nth-of-type(1) {
+  color: hsl(158, 36%, 37%);
+  font-family: "Fraunces";
+  font-weight: 700;
+  font-size: 2.3rem;
+}
+
+button {
+  display: flex;
+  width: 100%;
+  padding: 20px 35px;
+  border-radius: 24px;
+  background-color: hsl(158, 42%, 18%);
+  color: wheat;
+  font-weight: 600;
+  justify-content: space-evenly;
+  border: none;
+  overflow: hidden;
+  transition: all 0.3s ease-in;
+}
+button:hover {
+  background-color: hsl(158, 36%, 37%);
+  color: whitesmoke;
+  transform: scale(1.1);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 50px;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 600px) {
+  body {
+    display: block;
+    padding: 30px;
+    margin: 0 auto;
+  }
+  .container {
+    flex-direction: column;
+  }
+}
